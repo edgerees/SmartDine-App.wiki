@@ -5,9 +5,8 @@
 **Author:** Daniel Charouel ([Danoc99](https://github.com/Danoc99))
 
 **User Story:** John experiences time management situations before and after using SmartDine.
+![569367813-345e976a-0d30-4106-8f9c-1973e519cf8a](https://github.com/user-attachments/assets/ee99992c-fbd2-4828-a1e6-3041bf5bc426)
 
-
-![StoryBoard-Deliverable2](https://github.com/user-attachments/assets/345e976a-0d30-4106-8f9c-1973e519cf8a)
 
 
 #  StoryBoard 2
@@ -35,7 +34,6 @@
 **Author:** Alex Crown ([AlexCrown27](https://github.com/AlexCrown27))
 
 **User Story:** Student tries to eat between classes while hitting daily protein and calorie goals. Before using SmartDine: Walks to packed dining hall, no healthy food left, misses nutrition goals, late to class. After Using SmartDine: Opens SmartDine, gets recommended North Hall with 0 min wait and high protein options, makes it to class with time to spare.
-
 ![AlexStoryboards_page-0001](https://github.com/user-attachments/assets/d57533f4-c3b1-459a-8c10-1483db3ae3a6)
 ![AlexStoryboards_page-0002](https://github.com/user-attachments/assets/ce1b42ee-3464-4ba3-a1f2-e800c536a33a)
 
