@@ -30,7 +30,7 @@
 
 
 #  StoryBoard 4
-## Scheduling Feature StoryBoard - Alex
+## Nutrition and Schedule Feature StoryBoard - Alex
 
 **Author:** Alex Crown ([AlexCrown27](https://github.com/AlexCrown27))
 
