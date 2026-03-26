@@ -1,4 +1,6 @@
-## Storyboard - Time Management Feature
+# Time Management Story Board - Daniel 
+
+###  Storyboard - Time Management Feature
 **Author:** Daniel Charouel (Danoc99)
 
 **User Story:** John experiences time management situations before and after using SmartDine.
