@@ -1,1 +1,0 @@
-Put your story boards as new pages under this file:
