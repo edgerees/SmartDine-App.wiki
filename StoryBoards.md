@@ -34,9 +34,8 @@
 
 **Author:** Alex Crown ([AlexCrown27](https://github.com/AlexCrown27))
 
-**User Story:** Student tries to eat between classes while hitting daily protein and calorie goals.
-Before using SmartDine: Walks to packed dining hall, no healthy food left, misses nutrition goals, late to class.
-After Using SmartDine: Opens SmartDine, gets recommended North Hall with 0 min wait and high protein options, makes it to class with time to spare.
+**User Story:** Student tries to eat between classes while hitting daily protein and calorie goals. Before using SmartDine: Walks to packed dining hall, no healthy food left, misses nutrition goals, late to class. After Using SmartDine: Opens SmartDine, gets recommended North Hall with 0 min wait and high protein options, makes it to class with time to spare.
+
 ![AlexStoryboards_page-0001](https://github.com/user-attachments/assets/d57533f4-c3b1-459a-8c10-1483db3ae3a6)
 ![AlexStoryboards_page-0002](https://github.com/user-attachments/assets/ce1b42ee-3464-4ba3-a1f2-e800c536a33a)
 
