@@ -1,6 +1,6 @@
 
 #  StoryBoard 1
-## Time Management Feature StoryBoard - Daniel 
+## Time Management Feature - Daniel 
 
 **Author:** Daniel Charouel ([Danoc99](https://github.com/Danoc99))
 
@@ -12,7 +12,7 @@
 
 
 #  StoryBoard 2
-## Calorie Intake Feature StoryBoard - Edrees
+## Calorie Intake Feature - Edrees
 
 **Author:** Edrees Husseini ([edgerees](https://github.com/edgerees))
 
@@ -23,7 +23,7 @@
 
 
 #  StoryBoard 3
-## Menu and Timing Feature StoryBoard - Abdullah
+## Menu and Timing Feature - Abdullah
 
 **Author:** Abdullah Fattah ([abdulfattaha42](https://github.com/abdulfattaha42))
 
@@ -32,7 +32,7 @@
 
 
 #  StoryBoard 4
-## Nutrition and Schedule Feature StoryBoard - Alex
+## Nutrition and Schedule Feature - Alex
 
 **Author:** Alex Crown ([AlexCrown27](https://github.com/AlexCrown27))
 
