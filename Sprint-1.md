@@ -72,3 +72,8 @@ During Sprint 1 ....
 ## Sprint Outcome
 
 Sprint 1 was ....
+
+--- 
+## Objectives for the next Sprint
+
+For the next sprint, the team will focus on implementing the main code logic and linking to multiple databases. Student schedule and user information data will be collected through the constraint input and stored in the app’s database, which will be formatted and calculated to the user’s core goals. Menu and nutritional, and dining hall data will be pulled from a dynamic dataset or scrape, and congestion waiting time estimates will come from the Google Maps API. The ranking and filtering logic will then evaluate all these inputs together to return a ranked personalized recommendation to the user, and provide other options that align with the user’s goals.
