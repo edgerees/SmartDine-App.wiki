@@ -46,12 +46,12 @@ While working through Sprint 1, the use case diagram was updated to match what i
 
 The four use cases reflect the core functionality being created during this sprint, linked to their corresponding features and issues below which will be developed in future sprints.
 
-Create recommendation request button — #Issue
-Build recommendation result card — #Issue
-Display one-sentence recommendation — #Issue
-Display ranked dining alternatives — #Issue
-Display basic meal detail dropdown — #Issue
-Connect output display to sample recommendation data — #Issue
+- Create recommendation request button — #Issue
+- Build recommendation result card — #Issue
+- Display one-sentence recommendation — #Issue
+- Display ranked dining alternatives — #Issue
+- Display basic meal detail dropdown — #Issue
+- Connect output display to sample recommendation data — #Issue
 
 ---
 
