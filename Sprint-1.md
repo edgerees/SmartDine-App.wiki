@@ -23,7 +23,7 @@ The team distributed responsibilities to ensure balanced workload and successful
 - Described development difficulties and challenges faced during Sprint 1
 - Reviewed documentation for clarity and completeness
 
-**Member 3 -- **
+**Member 3 -- Alex Crown**
 - Confirmed that the diagram still reflects the implemented MVP behavior
 - Wrote the Revised Use Case Diagram Sprint 1 section
 - Helped define next sprint feature ideas
@@ -33,6 +33,25 @@ The team distributed responsibilities to ensure balanced workload and successful
 - Uploaded and ensured all files were correctly placed in the repository
 - Created and managed GitHub issues and sub-issues
 - Updated the project board and sprint timeline
+
+---
+## Original Use Case Diagram
+<img width="349" height="349" alt="image" src="https://github.com/user-attachments/assets/0e8ff03f-f0c0-4e97-9cba-2d0fd8b17cef" />
+
+---
+## Revised Use Case Diagram Sprint 1
+<img width="345" height="373" alt="image" src="https://github.com/user-attachments/assets/0a6d2209-8eef-4555-940f-288e476bb986" />
+
+While working through Sprint 1, the use case diagram was updated to match what is being built in the MVP, that means removing actors and use cases that were out of scope: GoogleMapsAPI actor, UniversityDiningSystem actor, and Submit meal feedback. These were cut because the live congestion integration, school account integration, and a feedback loop were all excluded from the MVP, and it was best to match our goals. The MVP is only focused on delivering a simple working recommendation demonstration first, and these removed features require additional infrastructure that takes additional time, which is beyond what can be reasonably described in Sprint 1.
+
+The four use cases reflect the core functionality being created during this sprint, linked to their corresponding features and issues below which will be developed in future sprints.
+
+Create recommendation request button — #Issue
+Build recommendation result card — #Issue
+Display one-sentence recommendation — #Issue
+Display ranked dining alternatives — #Issue
+Display basic meal detail dropdown — #Issue
+Connect output display to sample recommendation data — #Issue
 
 ---
 
