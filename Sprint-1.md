@@ -28,7 +28,7 @@ The team distributed responsibilities to ensure balanced workload and successful
 - Wrote the Revised Use Case Diagram Sprint 1 section
 - Helped define next sprint feature ideas
 
-**Member 4 -- **
+**Member 4 -- Edrees Husseini**
 - Organized and formatted the GitHub repository
 - Uploaded and ensured all files were correctly placed in the repository
 - Created and managed GitHub issues and sub-issues
