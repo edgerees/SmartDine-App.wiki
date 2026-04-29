@@ -64,7 +64,7 @@ A layered architecture design pattern was used to separate the system into:
 
 ---
 
-# Member 2 — Business Logic Layer - Abdulfattah Ahmed
+# Member 2 — Filtering System & Documentation - Abdulfattah Ahmed
 
 ## Implementation Work Completed
 
