@@ -32,19 +32,19 @@ The SmartDine application was developed using the following technologies:
 ## React
 React was used to build the user interface and manage user interactions such as selecting filters and viewing meal details.
 
-##Vite
+## Vite
 Vite was used as the development environment to quickly build and run the React application.
 
-##JavaScript
+## JavaScript
 JavaScript was used to implement application logic, including filtering and displaying ranked dining recommendations.
 
-##CSS
+## CSS
 CSS was used to style the application interface and ensure the layout fits a mobile-sized screen.
 
-##Git and GitHub
+## Git and GitHub
 Git and GitHub were used for version control, collaboration, and managing the project repository.
 
-##Layered Architecture
+## Layered Architecture
 A layered architecture design pattern was used to separate the system into:
 
 User Interface layer
