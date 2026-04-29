@@ -29,7 +29,7 @@
 
 The SmartDine application was developed using the following technologies:
 
-##React
+## React
 React was used to build the user interface and manage user interactions such as selecting filters and viewing meal details.
 
 ##Vite
