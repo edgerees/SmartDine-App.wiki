@@ -75,22 +75,18 @@ Additionally, reviewed the filtering and recommendation workflow to ensure consi
 ## Diagrams Created
 
 ### Conceptual Class Diagram
-![Conceptual Diagram]
 <img width="411" height="598" alt="ConceptualClassDiagram" src="https://github.com/user-attachments/assets/6eee757b-9e53-4df9-9212-a7099c1a1b71" />
 
 
 ### Detailed Class Diagram
-![Detailed Diagram]
 <img width="650" height="782" alt="DetailedClassDiagram" src="https://github.com/user-attachments/assets/737f70cd-5756-497f-9a7b-78c3dd750aad" />
 
 
 ### Sequence Diagram
-![Sequence Diagram]
 <img width="592" height="422" alt="sequencediagram" src="https://github.com/user-attachments/assets/77944f7f-177c-466d-8b12-10ff8ee73950" />
 
 
 ### Component Diagram
-![Component Diagram]
 <img width="832" height="392" alt="componentdiagram" src="https://github.com/user-attachments/assets/2c2d4792-dab6-48e7-8cb7-ba8a4da1a36d" />
 
 These diagrams were created to model the system structure, interactions between components, filtering workflow behavior, and overall MVP architecture.
