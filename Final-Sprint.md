@@ -20,10 +20,25 @@
 
 ## Diagrams Created
 
-* Layered Architecture Diagram
+## Layered Architecture Diagram
+
+<img width="653" height="845" alt="Diagram 1" src="https://github.com/user-attachments/assets/e9bd127a-a7a9-4c3c-bf06-880c9482f768" />
+<img width="653" height="845" alt="Diagram 1" src="https://github.com/user-attachments/assets/e9bd127a-a7a9-4c3c-bf06-880c9482f768" />
+
 * Sequence Diagram (User selects filter → system processes request → results displayed)
+
+<img width="652" height="843" alt="Diagram 2" src="https://github.com/user-attachments/assets/a6017dd8-5cae-4e39-9f85-32c891dad974" />
+<img width="652" height="843" alt="Diagram 2" src="https://github.com/user-attachments/assets/a6017dd8-5cae-4e39-9f85-32c891dad974" />
+
 * Class Diagram (UI, RecommendationService, DiningRepository)
+
+<img width="651" height="527" alt="Diagram 3" src="https://github.com/user-attachments/assets/9456cb3a-5c6b-4b24-8edc-4e4c2a713f10" />
+<img width="651" height="527" alt="Diagram 3" src="https://github.com/user-attachments/assets/9456cb3a-5c6b-4b24-8edc-4e4c2a713f10" />
+
 * Flow Diagram (User selects filter → system filters and ranks results → results displayed)
+
+<img width="362" height="839" alt="Diagram 4" src="https://github.com/user-attachments/assets/eefc7763-b614-4b9b-9486-190622ca5ce3" />
+<img width="362" height="839" alt="Diagram 4" src="https://github.com/user-attachments/assets/eefc7763-b614-4b9b-9486-190622ca5ce3" />
 
 ## Technology Used
 
@@ -47,9 +62,9 @@ Git and GitHub were used for version control, collaboration, and managing the pr
 ## Layered Architecture
 A layered architecture design pattern was used to separate the system into:
 
-User Interface layer
-Business Logic layer
-Persistence layer
+* User Interface layer
+* Business Logic layer
+* Persistence layer
 
 ---
 
