@@ -64,19 +64,30 @@ A layered architecture design pattern was used to separate the system into:
 
 ---
 
-# Member 2 — Business Logic Layer
+# Member 2 — Business Logic Layer - Abdulfattah Ahmed
 
 ## Implementation Work Completed
 
-...
+Implemented improvements to the SmartDine filtering system within the React MVP interface. Updated the recommendation controls by adding a reset filter feature that allows users to quickly clear selected filters and return the dining recommendations back to the default state. Improved the filtering UI layout to make the recommendation workflow more organized and user-friendly while keeping the implementation lightweight and compatible with the existing front-end structure.
+
+Additionally, reviewed the filtering and recommendation workflow to ensure consistency with the MVP goals and overall user experience defined in previous deliverables.
 
 ## Diagrams Created
 
-...
+Created the following software engineering diagrams for the SmartDine MVP:
+
+- Conceptual Class Diagram
+- Detailed Class Diagram
+- Sequence Diagram for the filtering process
+- Component Diagram
+
+These diagrams were created to model the system structure, interactions between components, filtering workflow behavior, and overall MVP architecture.
 
 ## Testing / Integration Work
 
-...
+Tested the updated filtering controls and reset functionality within the React interface to ensure recommendations displayed correctly after user interaction. Verified that resetting filters correctly restored the default recommendation state and cleared previous selections.
+
+Reviewed the integration between the recommendation display, filtering controls, and meal detail dropdowns to confirm that all interface components continued functioning correctly after the implementation updates.
 
 ---
 
