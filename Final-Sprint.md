@@ -131,20 +131,40 @@ As a result, a static but semi-realistic dataset was built manually in diningDat
 
 ---
 
-# Member 4 — Architecture, Documentation, and Demo Preparation
+# Member 4 — Architecture, Documentation, and Demo Preparation - Edrees Husseini
 
-## Repository and Project Management
+
+## Implementation Work Completed
+
+During the final sprint, I was responsible for setting up the data layer in SmartDine, which includes the Express backend, the data repository, with the sentence recommendation feature.
+
+
+## Diagrams Created
+
+### Conceptual Class Diagram
+<img width="2882" height="1086" alt="1" src="https://github.com/user-attachments/assets/5cac3342-38f9-4426-8975-ee67222a067a" />
+
+
+### Detailed Class Diagram
+<img width="2538" height="2580" alt="2" src="https://github.com/user-attachments/assets/5433202f-f563-4dff-afa2-9cb339ede70e" />
+
+### Sequence Diagram
+<img width="4005" height="2178" alt="3" src="https://github.com/user-attachments/assets/d5254ec0-5854-400b-9af7-d17497bcde99" />
+
+
+### Architecture Diagram
+<img width="871" height="2742" alt="4" src="https://github.com/user-attachments/assets/e9c16bfa-fc61-4f37-98e2-6700ff7f160a" />
+
 
 ...
 
 ## Documentation and Wiki Updates
 
-...
+I updated the project documentation and wiki to clearly reflect the system architecture, design decisions, and how the different layers interact. I also refined the diagrams and descriptions to ensure they accurately represent the current implementation and added details for new features like swipe tracking and enhanced recommendations. These updates help make the project easier to understand, maintain, and extend.
 
 ## Demo Preparation
 
-...
-
+To prepare for the demo, I reviewed the app’s core functionality and practiced explaining how user input flows through the system to generate recommendations. I focused on clearly demonstrating key features like filtering by time and traffic, as well as displaying swipe balance and detailed recommendation messages. This preparation helped ensure a smooth and confident walkthrough of the app during the presentation.
 ---
 
 # Software Reuse
