@@ -180,3 +180,26 @@ The system demonstrates a layered architecture consisting of:
 * User Interface layer
 * Business Logic layer
 * Data layer
+
+---
+
+# Change Log
+
+## Sprint 1
+- Created the initial SmartDine React application.
+- Implemented the basic mobile-style user interface.
+- Added the "Get Recommendation" button.
+- Added ranked dining recommendation placeholders.
+- Added meal details dropdowns for each recommendation.
+
+## Final Sprint
+- Added a layered architecture structure with separate UI, business logic, and data layers.
+- Integrated the React frontend with the backend dining data.
+- Added filtering functionality for highest protein, lowest calories, and lowest cost.
+- Updated filtering logic so restaurants are ranked based on all available meals instead of only the first meal.
+- Updated meal display order so meals are sorted based on the selected filter.
+
+## Requirement / Design Changes
+- The original MVP only displayed hard-coded recommendations.
+- During the final sprint, the system was updated to retrieve dining data through the backend and apply filtering logic through the service layer.
+- The team accommodated this change by separating responsibilities across the UI layer, business logic layer, and data layer.
