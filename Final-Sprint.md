@@ -165,6 +165,15 @@ I updated the project documentation and wiki to clearly reflect the system archi
 ## Demo Preparation
 
 To prepare for the demo, I reviewed the app’s core functionality and practiced explaining how user input flows through the system to generate recommendations. I focused on clearly demonstrating key features like filtering by time and traffic, as well as displaying swipe balance and detailed recommendation messages. This preparation helped ensure a smooth and confident walkthrough of the app during the presentation.
+
+Run Frontend:
+npm install
+npm run dev
+
+Run Backend:
+cd backend
+npm install
+npm start
 ---
 
 # Software Reuse
