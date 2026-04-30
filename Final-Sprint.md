@@ -147,6 +147,30 @@ As a result, a static but semi-realistic dataset was built manually in diningDat
 
 ---
 
+# Software Reuse
+
+## Reused Elements
+
+During the development of SmartDine we reused several existing tools and libraries, as well as included formulas to help develop and improve reliability of our design.
+
+* Express.js was used to build the backend server, and the Express documentation was referenced frequently for setting up routes, middleware, and handling HTTP requests. Reusing Express saved significant time compared to building a custom server from scratch. 
+
+* The Haversine formula was used as the basis for the calculateDistance() function in server.js, because it is a well-known mathematical formula used in navigation software to calculate the distance in miles between two GPS coordinates using the Earth's radius. [Reference:](https://en.wikipedia.org/wiki/Haversine_formula)
+
+* The Browser Geolocation API was used in DiningRepository.js via navigator.geolocation.getCurrentPosition() to retrieve the student's current GPS location. This is a built-in browser API that required no external library, and requests the user to access their location with a popup. [Reference:](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API)
+
+* React useState Hook was used throughout App.jsx to manage the component state which includes the filter selection, location results, and UI visibility. This is the standard React pattern for state management. [Reference:](https://react.dev/reference/react/useState)
+
+## Was Reuse Beneficial?
+
+Reuse was very beneficial in most cases but had small limitations in others. The Express.js and the React useState hook were straightforward reuses that saved time and worked exactly as expected. The Browser Geolocation API was also particularly valuable because it gave the app access to GPS coordinates with a single function call which made the entire distance and walk time feature possible without building any custom location infrastructure.
+
+The Haversine formula was reused from a mathematical reference rather than a library, so this meant it had to be manually implemented and tested. This gave our team full control over how the calculation worked and avoided importing libraries or packages, even though this took more effort.
+
+The biggest limitation of reuse in this project was the inability to reuse Sodexo's DineOnCampus data. Had that API been accessible, the entire dataset could have been pulled automatically instead of being built manually. This was the one area where reuse would have saved the most time but was not possible due to the access restrictions.
+
+---
+
 # Final Sprint Summary
 
 The SmartDine system allows users to receive ranked dining recommendations, view meal details, and apply filtering options based on nutritional and cost related.
