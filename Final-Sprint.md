@@ -107,8 +107,17 @@ Reviewed the integration between the recommendation display, filtering controls,
 
 ## Diagrams Created
 
+### Conceptual Class Diagram
 <img width="791" height="545" alt="Screenshot 2026-04-28 at 6 33 38 PM" src="https://github.com/user-attachments/assets/34f098af-fe83-484e-b4ff-47865be8b0f4" />
-<img width="791" height="545" alt="Screenshot 2026-04-28 at 6 33 38 PM" src="https://github.com/user-attachments/assets/34f098af-fe83-484e-b4ff-47865be8b0f4" />
+
+### Detailed Class Diagram
+<img width="552" height="650" alt="Screenshot 2026-04-29 at 6 54 11 PM" src="https://github.com/user-attachments/assets/1ba3afbc-c66f-40c9-a0ed-1df4603bde30" />
+
+### Sequence Diagram
+<img width="669" height="602" alt="Screenshot 2026-04-29 at 6 54 22 PM" src="https://github.com/user-attachments/assets/6e89f599-5dad-4323-b73c-0d8963b01499" />
+
+### Architecture Diagram
+<img width="777" height="462" alt="Screenshot 2026-04-29 at 7 28 40 PM" src="https://github.com/user-attachments/assets/2c45acea-0cc9-4b97-9388-32104b5bd726" />
 
 ## Database / Data Management Work
 
