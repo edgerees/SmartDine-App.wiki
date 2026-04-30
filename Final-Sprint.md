@@ -136,7 +136,7 @@ As a result, a static but semi-realistic dataset was built manually in diningDat
 
 ## Implementation Work Completed
 
-During the final sprint, I was responsible for setting up the data layer in SmartDine, which includes the Express backend, the data repository, with the sentence recommendation feature.
+I updated SmartDine so it now feels more like a real decision-support app instead of just a basic dining list. I added demo student profiles with things like age, height, weight, meal swipes, dining dollars, goals, and dietary preferences so the app can give more personalized recommendations. The recommendation system now ranks dining options based on wait time, nutrition, cost, meal swipes, and the student’s goal like maintaining, losing, or gaining weight. I also improved the UI so the demo looks cleaner and shows the student profile, calorie target, best meal match, and reasons for why SmartDine picked that dining option.
 
 
 ## Diagrams Created
