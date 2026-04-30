@@ -107,7 +107,8 @@ Reviewed the integration between the recommendation display, filtering controls,
 
 ## Diagrams Created
 
-...
+<img width="791" height="545" alt="Screenshot 2026-04-28 at 6 33 38 PM" src="https://github.com/user-attachments/assets/34f098af-fe83-484e-b4ff-47865be8b0f4" />
+<img width="791" height="545" alt="Screenshot 2026-04-28 at 6 33 38 PM" src="https://github.com/user-attachments/assets/34f098af-fe83-484e-b4ff-47865be8b0f4" />
 
 ## Database / Data Management Work
 
