@@ -99,7 +99,7 @@ Reviewed the integration between the recommendation display, filtering controls,
 
 ---
 
-# Member 3 — Persistence / Data Layer
+# Member 3 - Persistence / Data Layer - Alex Crown
 
 ## Implementation Work Completed
 
@@ -125,7 +125,9 @@ The data repository was built in DiningRepository, and serves as the bridge betw
 
 ## Database / Data Management Work
 
-...
+The original plan when creating this app was to pull the live menu data directly from GMU's dining website, which is powered by Sodexo DineOnCampus. This would have allowed the app to display real time menu items and current availability, which would have been realistic. However, after some research, I found that Sodexo does not provide a public API, and actively restricts third-party access to their data. Any attempt to access the DineOnCampus endpoints returned authentication errors which made live data retrieval impossible without breaking terms.
+
+As a result, a static but semi-realistic dataset was built manually in diningData.json. The file contains 18 real GMU dining locations including all 4 dining halls and 14 retail and cafe locations, each with 3 real menu items, GPS coordinates, base wait times, categories, street addresses, and nutrition information. Each meal includes a name, calorie count, protein content, and cost, where a cost of 0 indicates a meal swipe is required. Although the dataset is not live, the app still behaves dynamically because the backend updates wait times based on the current hour of day, which sort of simulates realistic traffic data (Which I couldn’t do because of a paywall on Google) such as breakfast, lunch, and dinner rush. This kept the system lightweight and reliable for the demo without depending on an external database connection that could fail.
 
 ---
 
